@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rumah Kita — Untuk Bapak, Ibu, Kirana & Kirani</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="floating-layer" aria-hidden="true"></div>
+
+  <main class="container">
+    <!-- 1. Pembuka -->
+    <header class="hero card reveal">
+      <span class="badge pulse-soft">Keluarga Kecil Terbaik 🏡💛</span>
+      <h1>Buat Bapak, Ibu, Kirana, dan Kirani</h1>
+      <p class="subtitle">
+        Ke mana pun langkah kita pergi seharian, pulang ke rumah bareng Bapak, Ibu, Kirana, dan Kirani selalu jadi tempat paling menenangkan.
+      </p>
+      <a href="#galeri-keluarga" class="btn btn-primary">Lihat Kenangan Kita ✨</a>
+    </header>
+
+    <!-- 2. Galeri Foto -->
+    <section id="galeri-keluarga" class="card gallery-card reveal">
+      <div class="section-top">
+        <h2>📸 Momen Hangat Kita</h2>
+        <span class="mini-pill">Klik foto untuk perbesar</span>
+      </div>
+      <p class="muted">Potret kecil yang selalu bikin kangen waktu lagi jauh dari rumah:</p>
+
+      <div class="photo-grid">
+        <figure class="photo-frame" data-caption="Kebersamaan sederhana yang selalu bikin hati hangat.">
+          <div class="photo-img-wrap">
+            <img src="foto1.jpeg" alt="Foto Keluarga 1" />
+          </div>
+          <figcaption>Kebersamaan sederhana yang selalu bikin hati hangat.</figcaption>
+        </figure>
+
+        <figure class="photo-frame" data-caption="Tawa bareng Bapak, Ibu, Kirana, dan Kirani.">
+          <div class="photo-img-wrap">
+            <img src="foto2.jpeg" alt="Foto Keluarga 2" />
+          </div>
+          <figcaption>Tawa bareng Bapak, Ibu, Kirana, dan Kirani.</figcaption>
+        </figure>
+
+        <figure class="photo-frame" data-caption="Tempat pulang terbaik di segala suasana.">
+          <div class="photo-img-wrap">
+            <img src="foto3.jpeg" alt="Foto Keluarga 3" />
+          </div>
+          <figcaption>Tempat pulang terbaik di segala suasana.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 3. Pesan per Anggota Keluarga -->
+    <section id="anggota-keluarga" class="card members-card reveal">
+      <h2>🤍 Pesan Hangat di Rumah</h2>
+      <p class="muted">Klik tab di bawah buat baca pesan khusus untuk masing-masing:</p>
+
+      <div class="tab-group">
+        <button class="tab-btn active" data-member="bapak">Bapak</button>
+        <button class="tab-btn" data-member="ibu">Ibu</button>
+        <button class="tab-btn" data-member="kirana">Kirana</button>
+        <button class="tab-btn" data-member="kirani">Kirani</button>
+      </div>
+
+      <div id="member-box" class="member-box">
+        <h3 id="member-title">Untuk Bapak</h3>
+        <p id="member-text">
+          Terima kasih ya, Pak, buat setiap kerja keras, ketegasan, dan perhatian Bapak buat keluarga kita. Semoga Bapak selalu sehat, kuat, dan nggak lupa istirahat.
+        </p>
+      </div>
+    </section>
+
+    <!-- 4. Slide Cerita & Doa -->
+    <section class="card story-card reveal">
+      <div class="story-top">
+        <span class="story-pill">✨ Cerita & Doa Keluarga</span>
+        <span id="story-counter" class="story-counter">Slide 1 / 3</span>
+      </div>
+      <h2>Hal-hal kecil yang bikin rumah selalu hidup.</h2>
+      <div class="story-box">
+        <p id="story-text">
+          "Obrolan santai di rumah, tawa bareng Kirana dan Kirani, serta perhatian Ibu dan Bapak—semuanya selalu bikin rumah terasa paling nyaman."
+        </p>
+      </div>
+      <div class="button-group">
+        <button id="prev-story-btn" class="btn btn-ghost">← Sebelumnya</button>
+        <button id="next-story-btn" class="btn btn-warm">Slide Berikutnya →</button>
+      </div>
+    </section>
+
+    <!-- 5. Penutup -->
+    <footer class="card closing-card reveal">
+      <h2>🌼 Selalu Bersama</h2>
+      <p>
+        Semoga Bapak, Ibu, Kirana, dan Kirani selalu diberikan kesehatan, rezeki yang berkah, dan hari-hari yang penuh kebahagiaan. Sayang banget sama kalian semua.
+      </p>
+    </footer>
+  </main>
+
+  <div id="photo-modal" class="photo-modal" aria-hidden="true">
+    <div class="modal-content">
+      <button id="close-modal-btn" class="close-modal" aria-label="Tutup foto">✕</button>
+      <img id="modal-img" src="" alt="Perbesar Foto Keluarga" />
+      <p id="modal-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
